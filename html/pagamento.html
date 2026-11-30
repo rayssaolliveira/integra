@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagamento | Integra Saúde</title>
+    <link rel="stylesheet" href="../css/exames.css">
+    <script src="../js/exames.js" defer></script>
+</head>
+
+<body>
+
+<header class="topbar">
+    <a href="index.html" class="brand">Integra <strong>Saúde</strong></a>
+    <nav>
+        <a href="exames.html">Voltar aos exames</a>
+    </nav>
+</header>
+
+<main class="container payment-container">
+
+    <section class="welcome">
+        <span class="eyebrow">ETAPA 2</span>
+        <h1>Finalizar agendamento</h1>
+        <p>Confira os dados do exame antes de confirmar.</p>
+    </section>
+
+    <section class="panel">
+        <h2>Resumo do agendamento</h2>
+
+        <div id="paymentSummary" class="payment-summary">
+            Carregando informações...
+        </div>
+
+        <div class="payment-total">
+            <span>Valor total</span>
+            <strong id="paymentTotal">R$ 0,00</strong>
+        </div>
+    </section>
+
+    <section class="panel">
+        <h2>Forma de pagamento</h2>
+
+        <form id="paymentForm">
+            <label for="paymentMethod">Selecione uma opção</label>
+
+            <select id="paymentMethod" required>
+                <option value="">Escolha a forma de pagamento</option>
+                <option value="Pix">Pix (simulação)</option>
+                <option value="Cartão de crédito">Cartão de crédito (simulação)</option>
+                <option value="Cartão de débito">Cartão de débito (simulação)</option>
+            </select>
+
+            <p class="hint">
+                Ambiente de demonstração: nenhuma cobrança será realizada.
+                Não informe dados reais de cartão.
+            </p>
+
+            <button type="submit" class="primary-button">
+                Simular pagamento aprovado
+            </button>
+
+            <button type="button" id="declinePayment" class="secondary-button">
+                Simular pagamento recusado
+            </button>
+        </form>
+
+        <p id="paymentMessage" class="feedback" aria-live="polite"></p>
+    </section>
+
+    <a href="exames.html" class="back-link">← Voltar para os exames</a>
+
+</main>
+
+<footer class="footer">
+    <p>© 2026 Integra Saúde — Projeto acadêmico.</p>
+</footer>
+
+</body>
+</html>

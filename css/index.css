@@ -1,0 +1,852 @@
+/*  1. CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f7fafc;
+    color: #26352f;
+    -webkit-font-smoothing: antialiased;
+}
+
+img {
+    max-width: 100%;
+}
+
+
+/* 2. CABEÇALHO */
+
+.header {
+    width: 100%;
+    background-color: #087CA7;
+    padding: 16px 0;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.10);
+    position: relative;
+    z-index: 10;
+}
+
+.header-container {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 35px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+/* 3. LOGO */
+
+.logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.logo img {
+    height: 85px;
+    width: auto;
+    max-width: 300px;
+    object-fit: contain;
+    display: block;
+}
+
+
+/*  4. MENU DE NAVEGAÇÃO */
+
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.navigation a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.2px;
+
+    transition: color 0.3s ease,
+                opacity 0.3s ease;
+}
+
+.navigation a:hover {
+    opacity: 0.75;
+}
+
+.navigation a:focus-visible,
+.logo:focus-visible {
+    outline: 2px solid #ffffff;
+    outline-offset: 5px;
+}
+
+
+/* 5. BANNER PRINCIPAL */
+
+.banner {
+    width: 100%;
+    height: 580px;
+    margin-top: 15px;
+    overflow: hidden;
+}
+
+.banner img {
+    display: block;
+    width: 100%;
+    height: 100%;
+
+    /* Mantém toda a imagem visível */
+    object-fit: fill;
+}
+
+
+/*  6. APRESENTAÇÃO INSTITUCIONAL */
+
+.about {
+    width: 100%;
+    background-color: #087CA7;
+    color: #ffffff;
+
+    padding: 65px 25px;
+    margin-top: 15px;
+
+    text-align: center;
+}
+
+.about-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.about-label {
+    display: inline-block;
+    color: #d6f4ff;
+
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+
+    margin-bottom: 18px;
+}
+
+.about h1 {
+    font-size: 38px;
+    font-weight: 500;
+    line-height: 1.3;
+
+    margin-bottom: 22px;
+}
+
+.about h1 strong {
+    font-weight: 800;
+    color: #ffffff;
+}
+
+.about p {
+    max-width: 750px;
+    margin: 0 auto;
+
+    color: #f0faff;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.9;
+}
+
+
+/* 7. SEÇÃO DE EXAMES*/
+
+.exams {
+    width: 100%;
+    padding: 75px 30px;
+    background-color: #f7fafc;
+}
+
+.exams-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading span {
+    color: #087CA7;
+
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    color: #16445b;
+
+    font-size: 32px;
+    font-weight: 700;
+
+    margin-top: 12px;
+    margin-bottom: 15px;
+}
+
+.section-heading p {
+    color: #687982;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+
+/* 8. CARTÕES DE EXAMES */
+
+.exams-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.exam-card {
+    background-color: #ffffff;
+
+    padding: 30px 25px;
+
+    border-radius: 12px;
+    border: 1px solid #e5edf1;
+
+    box-shadow: 0 4px 15px rgba(0, 50, 80, 0.05);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease,
+                border-color 0.3s ease;
+}
+
+.exam-card:hover {
+    transform: translateY(-6px);
+
+    border-color: #b9dce9;
+
+    box-shadow: 0 10px 25px rgba(0, 50, 80, 0.12);
+}
+
+.exam-icon {
+    width: 42px;
+    height: 42px;
+
+    background-color: #e5f5fa;
+    color: #087CA7;
+
+    border-radius: 10px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 15px;
+    font-weight: 800;
+
+    margin-bottom: 20px;
+}
+
+.exam-card h3 {
+    color: #16445b;
+
+    font-size: 18px;
+    font-weight: 700;
+
+    margin-bottom: 12px;
+}
+
+.exam-card p {
+    color: #687982;
+
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* 9. RODAPÉ */
+
+.footer {
+    width: 100%;
+
+    background-color: #075675;
+    color: #ffffff;
+
+    padding: 45px 30px 20px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto 35px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.footer-brand h2 {
+    font-size: 23px;
+    font-weight: 700;
+
+    margin-bottom: 12px;
+}
+
+.footer-brand p,
+.footer-info p {
+    color: #d6eaf1;
+
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.footer-info h3 {
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.footer-bottom {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-top: 20px;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.20);
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.footer-bottom p {
+    color: #d6eaf1;
+    font-size: 12px;
+}
+
+
+/*  10. TABLETS */
+
+@media (max-width: 768px) {
+
+    .header-container {
+        padding: 0 22px;
+    }
+
+    .logo img {
+        height: 70px;
+    }
+
+    .navigation {
+        gap: 20px;
+    }
+
+    .banner {
+        height: 220px;
+    }
+
+    .about {
+        padding: 45px 20px;
+    }
+
+    .about h1 {
+        font-size: 29px;
+    }
+
+    .about p {
+        font-size: 14px;
+    }
+
+    .exams {
+        padding: 55px 20px;
+    }
+
+    .section-heading h2 {
+        font-size: 26px;
+    }
+
+    .exams-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .exam-card {
+        padding: 22px 18px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+    }
+
+}
+
+
+/*  11. CELULARES */
+
+@media (max-width: 480px) {
+
+    .header {
+        padding: 12px 0;
+    }
+
+    .header-container {
+        padding: 0 15px;
+    }
+
+    .logo img {
+        height: 55px;
+        max-width: 150px;
+    }
+
+    .navigation {
+        gap: 13px;
+    }
+
+    .navigation a {
+        font-size: 13px;
+    }
+
+    .banner {
+        height: 150px;
+        margin-top: 12px;
+    }
+
+    .about {
+        margin-top: 25px;
+        padding: 38px 18px;
+    }
+
+    .about h1 {
+        font-size: 25px;
+    }
+
+    .about p {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .exams {
+        padding: 45px 18px;
+    }
+
+    .section-heading h2 {
+        font-size: 24px;
+    }
+
+    .section-heading p {
+        font-size: 14px;
+    }
+
+    .exams-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .exam-card {
+        padding: 25px 20px;
+    }
+
+    .footer {
+        padding: 35px 20px 20px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+}
+
+
+/*  12. ACESSIBILIDADE - MOVIMENTO */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+
+}
+
+/* =========================================
+   13. BOTÃO DE ACESSO
+========================================= */
+
+.login-button {
+    background: #ffffff;
+    color: #087CA7;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    padding: 11px 24px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.login-button:hover {
+    background: #e5f5fa;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+}
+
+
+/* 14. FUNDO DA JANELA */
+
+.login-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(8, 35, 52, 0.72);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+    z-index: 1000;
+}
+
+.login-overlay.active {
+    display: flex;
+}
+
+
+/* 15. CARTÃO DE LOGIN */
+
+.login-box {
+    position: relative;
+    width: 100%;
+    max-width: 440px;
+
+    background: #ffffff;
+    padding: 42px 38px 35px;
+
+    border-radius: 20px;
+    text-align: center;
+
+    border: 1px solid rgba(255,255,255,0.7);
+
+    box-shadow:
+        0 25px 70px rgba(0, 25, 45, 0.25),
+        0 5px 15px rgba(0, 0, 0, 0.05);
+
+    overflow: hidden;
+
+    animation: aparecerLogin 0.35s ease;
+}
+
+/* Detalhe azul na parte superior */
+
+.login-box::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 6px;
+
+    background: linear-gradient(
+        90deg,
+        #075675,
+        #087CA7,
+        #35B5D5
+    );
+}
+
+@keyframes aparecerLogin {
+    from {
+        opacity: 0;
+        transform: translateY(25px) scale(0.97);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+
+/*  16. TÍTULOS */
+
+.login-box h2 {
+    color: #16445b;
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: -0.7px;
+
+    margin-bottom: 10px;
+}
+
+.login-description {
+    color: #74838d;
+    font-size: 14px;
+    line-height: 1.7;
+
+    margin-bottom: 27px;
+}
+
+
+/* 17. CAMPO NOME */
+
+.login-box label[for="nameInput"] {
+    display: block;
+    text-align: left;
+
+    color: #344653;
+    font-size: 13px;
+    font-weight: 700;
+
+    margin-bottom: 9px;
+}
+
+#nameInput {
+    display: block;
+    width: 100%;
+    height: 49px;
+
+    padding: 0 15px;
+    margin-bottom: 24px;
+
+    background: #f7fafc;
+    color: #26352f;
+
+    border: 1px solid #dce6eb;
+    border-radius: 10px;
+
+    font-family: inherit;
+    font-size: 14px;
+    letter-spacing: normal;
+    text-align: left;
+
+    outline: none;
+    transition: all 0.25s ease;
+}
+
+#nameInput::placeholder {
+    color: #a0adb5;
+    font-size: 13px;
+}
+
+#nameInput:focus {
+    background: #ffffff;
+    border-color: #087CA7;
+    box-shadow: 0 0 0 4px rgba(8, 124, 167, 0.10);
+}
+
+
+/* 18. CÓDIGO DE VERIFICAÇÃO */
+
+.verification-code {
+    background: linear-gradient(
+        135deg,
+        #eaf7fb,
+        #f3faff
+    );
+
+    color: #087CA7;
+
+    padding: 17px 15px;
+    margin-bottom: 17px;
+
+    border: 1px solid #d8edf5;
+    border-radius: 12px;
+
+    font-size: 34px;
+    font-weight: 800;
+    letter-spacing: 12px;
+
+    box-shadow: inset 0 1px 3px rgba(8, 124, 167, 0.04);
+}
+
+
+/* =========================================
+   19. CAMPO DO CÓDIGO
+========================================= */
+
+#codeInput {
+    display: block;
+    width: 100%;
+    height: 52px;
+
+    padding: 0 15px;
+
+    background: #ffffff;
+    color: #16445b;
+
+    border: 1px solid #dce6eb;
+    border-radius: 10px;
+
+    font-family: inherit;
+    font-size: 17px;
+    font-weight: 600;
+
+    text-align: center;
+    letter-spacing: 7px;
+
+    outline: none;
+    transition: all 0.25s ease;
+}
+
+#codeInput::placeholder {
+    color: #a0adb5;
+    font-size: 13px;
+    letter-spacing: 1px;
+    font-weight: 400;
+}
+
+#codeInput:focus {
+    border-color: #087CA7;
+    box-shadow: 0 0 0 4px rgba(8, 124, 167, 0.10);
+}
+
+
+/* =========================================
+   20. MENSAGENS DO SISTEMA
+========================================= */
+
+.login-message {
+    min-height: 24px;
+    margin: 13px 0;
+
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.login-message.error {
+    color: #d93025;
+}
+
+.login-message.success {
+    color: #168653;
+}
+
+
+/* =========================================
+   21. BOTÃO ENTRAR
+========================================= */
+
+.confirm-login {
+    width: 100%;
+    min-height: 51px;
+
+    padding: 14px;
+
+    background: linear-gradient(
+        135deg,
+        #087CA7,
+        #075675
+    );
+
+    color: #ffffff;
+
+    border: none;
+    border-radius: 10px;
+
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    box-shadow: 0 5px 14px rgba(8, 124, 167, 0.20);
+
+    transition: all 0.3s ease;
+}
+
+.confirm-login:hover {
+    transform: translateY(-2px);
+
+    box-shadow: 0 8px 20px rgba(8, 124, 167, 0.28);
+}
+
+.confirm-login:active {
+    transform: translateY(0);
+}
+
+
+/* =========================================
+   22. BOTÃO FECHAR
+========================================= */
+
+.close-login {
+    position: absolute;
+    top: 15px;
+    right: 18px;
+
+    width: 34px;
+    height: 34px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #f1f5f7;
+    border: none;
+    border-radius: 50%;
+
+    color: #71818b;
+    font-size: 23px;
+
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.close-login:hover {
+    background: #e5f5fa;
+    color: #087CA7;
+    transform: rotate(90deg);
+}
+
+
+/* =========================================
+   23. RESPONSIVIDADE DO LOGIN
+========================================= */
+
+@media (max-width: 480px) {
+
+    .login-box {
+        max-width: 100%;
+        padding: 40px 23px 28px;
+        border-radius: 16px;
+    }
+
+    .login-box h2 {
+        font-size: 23px;
+    }
+
+    .login-description {
+        font-size: 13px;
+    }
+
+    .verification-code {
+        font-size: 29px;
+        letter-spacing: 9px;
+    }
+
+    .login-button {
+        padding: 9px 14px;
+        font-size: 12px;
+    }
+}

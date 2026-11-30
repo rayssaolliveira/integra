@@ -1,0 +1,218 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="author" content="Rayssa de Oliveira">
+    <meta name="description" content="Integra Saúde - Plataforma de exames e serviços de saúde.">
+
+    <title>Integra Saúde | Saúde e Exames</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/index.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="header-container">
+
+        <a href="#" class="logo" aria-label="Página inicial Integra Saúde">
+            <img src="../image/logo.png" alt="Integra Saúde">
+        </a>
+
+        <nav class="navigation" aria-label="Menu principal">
+            <a href="#exames">Exames</a>
+            <a href="#agenda">Agenda</a>
+
+            <button type="button" class="login-button" id="loginButton">
+                Login
+            </button>
+        </nav>
+
+    </div>
+</header>
+
+<div class="login-overlay" id="loginOverlay">
+    <div class="login-box">
+
+        <button type="button" class="close-login" id="closeLogin" aria-label="Fechar login">
+            &times;
+        </button>
+
+        <h2>Acesso ao sistema</h2>
+
+        <p class="login-description">
+            Informe seu nome e digite o código de verificação
+            para acessar a área de exames.
+        </p>
+
+        <label for="nameInput">Nome completo:</label>
+        <input type="text" id="nameInput" placeholder="Digite seu nome completo" autocomplete="name">
+
+        <div class="verification-code" id="verificationCode">
+            00000
+        </div>
+
+        <input type="text" id="codeInput" placeholder="Digite os 5 dígitos"
+               maxlength="5" inputmode="numeric" autocomplete="off">
+
+        <p class="login-message" id="loginMessage" aria-live="polite"></p>
+
+        <button type="button" class="confirm-login" id="confirmLogin">
+            Entrar
+        </button>
+
+    </div>
+</div>
+
+<main>
+
+    <section class="banner">
+        <img src="../image/2.png" alt="Equipe Integra Saúde">
+    </section>
+
+    <section class="about">
+        <div class="about-container">
+
+            <span class="about-label">INTEGRA SAÚDE</span>
+
+            <h1>
+                Há mais de <strong>5 anos</strong>
+                cuidando da sua saúde!
+            </h1>
+
+            <p>
+                Atuamos na área de exames e diagnósticos,
+                oferecendo atendimento com compromisso,
+                responsabilidade e atenção em cada etapa.
+                Nosso objetivo é proporcionar mais praticidade
+                e confiança para quem busca cuidar da saúde.
+            </p>
+
+        </div>
+    </section>
+
+    <section class="exams" id="exames">
+        <div class="exams-container">
+
+            <div class="section-heading">
+                <span>CONHEÇA NOSSOS SERVIÇOS</span>
+
+                <h2>Exames e Diagnósticos</h2>
+
+                <p>
+                    Conte com uma variedade de exames para
+                    auxiliar no acompanhamento da sua saúde.
+                </p>
+            </div>
+
+            <div class="exams-grid">
+
+                <div class="exam-card">
+                    <div class="exam-icon">01</div>
+                    <h3>Exames de Sangue</h3>
+                    <p>
+                        Hemograma, glicemia, colesterol,
+                        triglicerídeos e outros exames laboratoriais.
+                    </p>
+                </div>
+
+                <div class="exam-card">
+                    <div class="exam-icon">02</div>
+                    <h3>Exames de Urina</h3>
+                    <p>
+                        Exames de urina para avaliação
+                        e acompanhamento da saúde.
+                    </p>
+                </div>
+
+                <div class="exam-card">
+                    <div class="exam-icon">03</div>
+                    <h3>Ultrassonografia</h3>
+                    <p>
+                        Exames de imagem realizados por
+                        meio de tecnologia de ultrassom.
+                    </p>
+                </div>
+
+                <div class="exam-card">
+                    <div class="exam-icon">04</div>
+                    <h3>Raio-X</h3>
+                    <p>
+                        Exames radiológicos para auxiliar
+                        na avaliação de diferentes estruturas do corpo.
+                    </p>
+                </div>
+
+                <div class="exam-card">
+                    <div class="exam-icon">05</div>
+                    <h3>Mamografia</h3>
+                    <p>
+                        Exame de imagem utilizado na avaliação
+                        das mamas.
+                    </p>
+                </div>
+
+                <div class="exam-card">
+                    <div class="exam-icon">06</div>
+                    <h3>Tomografia</h3>
+                    <p>
+                        Exame de imagem que permite visualizar
+                        estruturas internas do organismo.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer class="footer" id="agenda">
+    <div class="footer-container">
+
+        <div class="footer-brand">
+            <h2>Integra Saúde</h2>
+
+            <p>
+                Cuidado, confiança e compromisso
+                com a sua saúde.
+            </p>
+        </div>
+
+        <div class="footer-info">
+            <h3>Atendimento</h3>
+            <p>Exames e Diagnósticos</p>
+            <p>Saúde e qualidade de vida</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>
+            © 2026 Integra Saúde.
+            Todos os direitos reservados.
+        </p>
+
+        <p>Desenvolvido com cuidado e responsabilidade.</p>
+
+        <p>
+            Este site foi desenvolvido exclusivamente para fins acadêmicos e educacionais,
+            como parte de um projeto estudantil. Não representa uma instituição de saúde real
+            e não realiza atendimentos ou serviços médicos.
+        </p>
+    </div>
+</footer>
+
+<script src="../js/script.js"></script>
+
+</body>
+</html>

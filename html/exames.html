@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exames | Integra Saúde</title>
+    <link rel="stylesheet" href="../css/exames.css">
+    <script src="../js/exames.js" defer></script>
+</head>
+
+<body>
+
+<header class="topbar">
+    <a href="index.html" class="brand">Integra <strong>Saúde</strong></a>
+
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="#lista-exames">Exames</a>
+        <button id="myExamsButton" class="nav-button">
+            Meus exames
+        </button>
+    </nav>
+</header>
+
+<main class="container">
+
+    <section class="welcome">
+        <span class="eyebrow">CUIDADO E PREVENÇÃO</span>
+        <h1>Agende seus exames</h1>
+        <p>
+            Escolha o exame desejado, selecione o melhor horário
+            e faça seu agendamento de maneira simples.
+        </p>
+    </section>
+
+    <section id="lista-exames">
+        <div class="section-title">
+            <div>
+                <span class="eyebrow">NOSSOS SERVIÇOS</span>
+                <h2>Exames disponíveis</h2>
+            </div>
+        </div>
+
+        <div id="examList" class="exam-grid"></div>
+    </section>
+
+    <section id="bookingSection" class="panel hidden">
+        <div class="panel-heading">
+            <div>
+                <span class="eyebrow">ETAPA 1</span>
+                <h2>Escolha seu horário</h2>
+            </div>
+            <button id="closeBooking" class="close-button" aria-label="Fechar">×</button>
+        </div>
+
+        <div id="selectedExamInfo" class="selected-exam"></div>
+
+        <form id="bookingForm">
+            <label for="appointmentDate">Data do exame</label>
+            <input type="date" id="appointmentDate" required>
+
+            <label for="appointmentTime">Horário disponível</label>
+            <select id="appointmentTime" required>
+                <option value="">Selecione uma data primeiro</option>
+            </select>
+
+            <p class="hint">
+                Os horários são demonstrativos e não representam
+                disponibilidade em tempo real.
+            </p>
+
+            <button type="submit" class="primary-button">
+                Continuar para pagamento
+            </button>
+        </form>
+    </section>
+
+    <section id="myExamsSection" class="panel hidden">
+        <div class="panel-heading">
+            <div>
+                <span class="eyebrow">ÁREA DO PACIENTE</span>
+                <h2>Meus exames</h2>
+                <p class="muted">Consulte seus agendamentos confirmados.</p>
+            </div>
+            <button id="closeMyExams" class="close-button" aria-label="Fechar">×</button>
+        </div>
+
+        <div id="appointmentsList"></div>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <p>© 2026 Integra Saúde — Projeto acadêmico.</p>
+</footer>
+
+</body>
+</html>
